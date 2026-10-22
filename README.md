@@ -1,10 +1,10 @@
-# Turf AI Booking
+# SlotPilot
 
 AI-powered WhatsApp booking system for football turf businesses.
 
 ## 🎯 Project Goal
 
-Turf AI Booking helps football turf owners manage their bookings through WhatsApp.
+SlotPilot helps football turf owners manage their bookings through WhatsApp.
 
 Customers can:
 - Discover turf information
@@ -57,8 +57,8 @@ PostgreSQL
 ### Quick Start
 1. **Clone the repository:**
    ```bash
-   git clone <repo-url>
-   cd turf-ai-booking
+   git clone https://github.com/psodage/SlotPilot.git
+   cd SlotPilot
    ```
 2. **Setup Environment Variables:**
    ```bash
